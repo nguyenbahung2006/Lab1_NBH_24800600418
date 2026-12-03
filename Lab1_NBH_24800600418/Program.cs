@@ -1,4 +1,5 @@
-﻿int a = 0, b = 0, c = 0;
+﻿Console.OutputEncoding = System.Text.Encoding.UTF8;
+int a = 0, b = 0, c = 0;
 Console.WriteLine("Nhập số nguyên a: ");
 
 

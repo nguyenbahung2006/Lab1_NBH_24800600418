@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="Bài1/Bài1.csproj" Id="939e0fba-03f5-4dca-81b1-80edcda6b275" />
+  <Project Path="Bài2/Bài2.csproj" Id="f40e78ea-ead7-40b0-a3c2-3a0d8572ee41" />
+  <Project Path="Bài3/Bai3.csproj" Id="013c763c-902d-42f9-b056-508b8f3e8e4b" />
   <Project Path="Lab1_NBH_24800600418/Lab1_NBH_24800600418.csproj" />
 </Solution>
